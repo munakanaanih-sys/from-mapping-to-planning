@@ -162,7 +162,7 @@ video.vert{max-width:380px;margin:0 auto}
 </div>
 <div class="L" data-l="he" lang="he">
 <header>
-  <img class="logo" src="img/logo.jpg" alt="ברקים חכמים">
+  <img class="logo" src="img/logo.jpg" alt="הבזקים חכמים">
   <div class="k">דף ההסבר הרשמי של הפלטפורמה</div>
   <h1>הפלטפורמה «מהמבדק הכיתתי לתוכנית ההתערבות»</h1>
   <p>כל מה שצריך כדי לעבוד עם הפלטפורמה: סרטון הסבר, מדריך למשתמש צעד אחר צעד, תבניות לתוכנית ההתערבות (שבלונות) וקבצי דוגמה להתנסות.</p>
@@ -246,7 +246,7 @@ video.vert{max-width:380px;margin:0 auto}
 </section>
 </main>
 <footer>
-  <div class="sig">ברקים חכמים עם מונא מוסטפא</div>
+  <div class="sig">הבזקים חכמים עם מונא מוסטפא</div>
   <div>רכזת הערכה ומדריכת הערכה</div>
 </footer>
 </div>
@@ -258,7 +258,7 @@ video.vert{max-width:380px;margin:0 auto}
   function set(x){document.querySelectorAll('.L').forEach(function(e){e.classList.toggle('on',e.dataset.l===x)});
     document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.set===x)});
     document.documentElement.lang=x;
-    document.title=x==='he'?'מדריך לפלטפורמה «מהמבדק הכיתתי לתוכנית ההתערבות» – ברקים חכמים':'دليل منصة «من المسح الصفي إلى خطة التدخل» – ومضات ذكية';
+    document.title=x==='he'?'מדריך לפלטפורמה «מהמבדק הכיתתי לתוכנית ההתערבות» – הבזקים חכמים':'دليل منصة «من المسح الصفي إلى خطة التدخل» – ومضات ذكية';
     document.querySelectorAll('video').forEach(function(v){if(!v.closest('.L.on'))v.pause()});}
   document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){set(b.dataset.set);history.replaceState(null,'','?lang='+b.dataset.set)}});
   set(l);

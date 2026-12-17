@@ -172,8 +172,8 @@ he:{dir:'rtl',
   version:'גרסה %1 של המבדק', versionsNote:'בקובץ יש %1 גרסאות שונות של המבדק (שאלות או ניקוד שונים). כל כיתה תנותח לפי הגרסה שלה.', colSec:'חלק',
   issTitle:'הערות על הקובץ – כדאי לתקן', issOver:'%N ציונים גבוהים מהניקוד המרבי של השאלה', issAbs:'%N תלמידים בלי ציונים אבל עם סה"כ 0 (נעדרים, לא נספרו)', issTot:'%N סיכומים מוקלדים שאינם שווים לסכום הציונים', issNoTot:'%N תלמידים עם ציונים בלי סה"כ מוקלד',
   issHint:'הפלטפורמה סופרת ציון חורג כניקוד המרבי ולא סופרת נעדרים, ולכן הממוצע עשוי להיות שונה מעט מגיליון הסיכום שבקובץ. Claude ירכז את הרשימה המלאה בגיליון ההערות.', issMore:'הצגת הפרטים', row:'שורה', cSheet:'כיתה', cWhere:'תא', cName:'תלמיד/ה', cWhat:'הערה', dOver:'%V מתוך %M', dAbs:'נעדר/ת – סה"כ 0', dTot:'סכום %S ≠ מוקלד %T', dNoTot:'בלי סה"כ (Σ %S)',
-  brand:'ניצוצות חכמים עם מונא מוסטפא', name:'מהמבדק הכיתתי לתוכנית ההתערבות',
-  badge:'רכזת הערכה — מונא מוסטפא', splashLabel:'בחרו את שפת הפלטפורמה',  coverLang:'שפת דף השער', splashFooter:'פלטפורמת ניצוצות חכמים',
+  brand:'הבזקים חכמים עם מונא מוסטפא', name:'מהמבדק הכיתתי לתוכנית ההתערבות',
+  badge:'רכזת הערכה — מונא מוסטפא', splashLabel:'בחרו את שפת הפלטפורמה',  coverLang:'שפת דף השער', splashFooter:'פלטפורמת הבזקים חכמים',
   intro:'העלו את קובץ האקסל עם תוצאות המבדק הכיתתי – גם אם לא נוצר בפלטפורמת המבדק – וקבלו פרומפט מוכן ל-Claude שבונה ניתוח מלא ודוח מסכם, ואחר כך פרומפט לתוכנית התערבות.',
   back:'החלפת שפה',
   c1:'פרטי המורה והמבדק', tName:'שם המורה', tNamePh:'לדוגמה: מונא מוסטפא', school:'בית הספר', opt:'(רשות)',
@@ -998,7 +998,7 @@ function liveIssues(res){
    Same report structure as the class-screening platform (detailed Excel + short Word דוח מסכם),
    but built from the teacher's details and the structure this page read from the attached file. */
 const LOGO="https://i.postimg.cc/SNgVgv8L/my-new-icon.png";
-const BRAND={ar:'ومضات ذكية مع منى مصطفى',he:'ניצוצות חכמים עם מונא מוסטפא'};
+const BRAND={ar:'ومضات ذكية مع منى مصطفى',he:'הבזקים חכמים עם מונא מוסטפא'};
 const brandOf=(l)=>BRAND[l]||BRAND.ar;
 /* the grade the teacher chose decides the stage; the class names are used only if no grade was chosen */
 function stageOf(teacher,classes){ const g=gradeNumber(teacher&&teacher.grade); if(g!==null) return g<=6?'elem':'mid'; return detectStage(teacher,classes); }
@@ -1232,7 +1232,7 @@ ${RULE}
    - At most 2–3 pages per class, plus a cover page and a one-page overall summary.
 
    Word structure:
-   1. Cover page: the title "${S.title} – [grade level(s)]", ${teacher.name?`the teacher's name (${teacher.name}), `:''}${teacher.school?`the school (${teacher.school}), `:''}the classes included (with their names from the file), and the date${teacher.date?` (${teacher.date})`:''}. Under them, one small, light-grey line (10 pt, centred): "${AR?'أُعدّ بمساعدة منصة ومضات ذكية – منى مصطفى':'הוכן בסיוע פלטפורמת ניצוצות חכמים – מונא מוסטפא'}", with the platform logo small above it (about 2 cm; logo at ${LOGO} – if you cannot download it, use the text only and do not stop or mention it).
+   1. Cover page: the title "${S.title} – [grade level(s)]", ${teacher.name?`the teacher's name (${teacher.name}), `:''}${teacher.school?`the school (${teacher.school}), `:''}the classes included (with their names from the file), and the date${teacher.date?` (${teacher.date})`:''}. Under them, one small, light-grey line (10 pt, centred): "${AR?'أُعدّ بمساعدة منصة ومضات ذكية – منى مصطفى':'הוכן בסיוע פלטפורמת הבזקים חכמים – מונא מוסטפא'}", with the platform logo small above it (about 2 cm; logo at ${LOGO} – if you cannot download it, use the text only and do not stop or mention it).
    2. Overall summary, one page: the 5 most important findings, and the colour legend (the ranges and their colours).
    3. ${multi?'For each grade level, in order: (a) for each class of that grade':'For each class, in order'}:
       a. A small table of key figures: number of students, class average, and the number of students in each of the ${nb} ranges.
@@ -1272,7 +1272,7 @@ function planSubject(subject,otherName){
 function planDefaultLang(subject){ return subject==='arabic'?'ar':'he'; }
 const PLAN_TXT={
   ar:{lang:'Modern Standard Arabic',plan:'خطة التدخل',notes:'ملاحظات وافتراضات',prepared:'أُعدّ بمساعدة منصة ومضات ذكية – منى مصطفى',footer:'ومضات ذكية مع منى مصطفى',name:'Arabic'},
-  he:{lang:'Hebrew',plan:'תוכנית התערבות',notes:'הערות והנחות',prepared:'הוכן בסיוע פלטפורמת ניצוצות חכמים – מונא מוסטפא',footer:'ניצוצות חכמים עם מונא מוסטפא',name:'Hebrew'}
+  he:{lang:'Hebrew',plan:'תוכנית התערבות',notes:'הערות והנחות',prepared:'הוכן בסיוע פלטפורמת הבזקים חכמים – מונא מוסטפא',footer:'הבזקים חכמים עם מונא מוסטפא',name:'Hebrew'}
 };
 const TPL_LANG_NAME={he:'Hebrew',ar:'Arabic',en:'English'};
 /* the example heading, in the template language, followed by its translation in the plan language */
@@ -1781,7 +1781,7 @@ var r=n>=MIN?Math.floor(n/10)*10:n,el=document.createElement("div");el.id="wm-vi
 el.style.cssText="background:#12324a;color:#fff;text-align:center;padding:7px 12px;font-weight:600;font-size:15px;line-height:1.4;font-family:inherit;position:relative;z-index:50";
 function t(){var l=(document.documentElement.lang||"ar").slice(0,2),f=r.toLocaleString("en-US"),m=n>=MIN,b="<b style='color:#f2a541'>"+f+"</b>";
 el.dir=l=="en"?"ltr":"rtl";
-el.innerHTML="✨ "+(l=="he"?(m?"יותר מ־":"")+b+" כניסות לפלטפורמות ברקים חכמים":l=="en"?(m?"Over ":"")+b+" visits to Smart Sparks platforms":(m?"أكثر من ":"")+b+" زيارة لمنصات ومضات ذكية");}
+el.innerHTML="✨ "+(l=="he"?(m?"יותר מ־":"")+b+" כניסות לפלטפורמות הבזקים חכמים":l=="en"?(m?"Over ":"")+b+" visits to Smart Sparks platforms":(m?"أكثر من ":"")+b+" زيارة لمنصات ومضات ذكية");}
 t();document.body.insertBefore(el,document.body.firstChild);
 new MutationObserver(t).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
 }).catch(function(){});})();</script>
