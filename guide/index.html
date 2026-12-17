@@ -9,7 +9,7 @@
 <meta property="og:description" content="فيديو شرح، دليل استخدام، نماذج لخطة التدخل ونماذج افتراضية للتجربة – ومضات ذكية مع منى مصطفى">
 <meta property="og:image" content="https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/img/poster.jpg">
 <link rel="icon" href="img/logo.jpg">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Reem+Kufi:wght@600;700&family=Noto+Sans+Hebrew:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Reem+Kufi:wght@600;700&family=Noto+Sans+Hebrew:wght@400;700&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#16294d;--navy2:#1f3d6e;--gold:#f5b324;--orange:#f28a1c;--teal:#0d9488;--ink:#1f2937;--muted:#64748b;--bg:#f6f7fb}
 *{box-sizing:border-box}
@@ -54,9 +54,18 @@ video{width:100%;border-radius:14px;background:#000;display:block}
 footer{text-align:center;padding:26px 12px 40px;color:var(--muted);font-size:14px}
 footer .sig{font-family:'Reem Kufi';font-size:20px;color:var(--navy2)}
 @media (max-width:640px){.guide{grid-template-columns:1fr}.guide img{max-width:220px;margin:auto}section{padding:22px 16px}}
+.lang{position:fixed;top:14px;left:14px;z-index:10;background:#fff;border-radius:999px;padding:4px;box-shadow:0 4px 16px rgba(0,0,0,.18);display:flex;gap:2px}
+.lang button{border:0;background:none;padding:7px 14px;border-radius:999px;font:600 14px 'IBM Plex Sans Arabic','Rubik',sans-serif;color:#475569;cursor:pointer}
+.lang button.on{background:linear-gradient(90deg,#0ea5e9,#22d3ee);color:#fff}
+.L{display:none}.L.on{display:block}
+[data-l="he"], [data-l="he"] h1, [data-l="he"] .sig{font-family:'Rubik','Noto Sans Hebrew',sans-serif}
+[data-l="he"] h1{font-weight:800}
+.soon{background:#f1f5f9;border:2px dashed #cbd5e1;border-radius:14px;padding:26px;text-align:center;color:#334155;font-size:16px}
 </style>
 </head>
 <body>
+<div class="lang" role="group" aria-label="اللغة / שפה"><button data-set="ar">العربية</button><button data-set="he">עברית</button></div>
+<div class="L" data-l="ar">
 <header>
   <img class="logo" src="img/logo.jpg" alt="ومضات ذكية">
   <div class="k">صفحة الشرح الرسمية للمنصة</div>
@@ -149,5 +158,107 @@ footer .sig{font-family:'Reem Kufi';font-size:20px;color:var(--navy2)}
   <div class="sig">ومضات ذكية مع منى مصطفى</div>
   <div>مركّزة تقييم ومرشدة تقييم</div>
 </footer>
+</div>
+<div class="L" data-l="he" lang="he">
+<header>
+  <img class="logo" src="img/logo.jpg" alt="ברקים חכמים">
+  <div class="k">דף ההסבר הרשמי של הפלטפורמה</div>
+  <h1>הפלטפורמה «מהמבדק הכיתתי לתוכנית ההתערבות»</h1>
+  <p>כל מה שצריך כדי לעבוד עם הפלטפורמה: סרטון הסבר, מדריך למשתמש צעד אחר צעד, תבניות לתוכנית ההתערבות (שבלונות) וקבצי דוגמה להתנסות.</p>
+  <a class="cta p" href="https://munakanaanih-sys.github.io/from-mapping-to-planning/" target="_blank" rel="noopener">↗ פתיחת הפלטפורמה</a>
+  <a class="cta s" href="#guide-he">📘 למדריך</a>
+</header>
+<nav>
+  <a href="#video-he">🎬 הסרטון</a><a href="#guide-he">📘 המדריך</a><a href="#templates-he">🗂️ תבניות לתוכנית</a><a href="#demo-he">🧪 קבצי דוגמה</a>
+</nav>
+<main>
+<section id="video-he">
+  <h2><span class="n">1</span>סרטון הסבר</h2>
+  <p class="lead">סיור בפלטפורמה: מהעלאת קובץ תוצאות המבדק, דרך הדוח המסכם, ועד תוכנית ההתערבות.</p>
+  <div class="soon">🎬 הסרטון בעברית יעלה בקרוב. בינתיים אפשר לצפות בגרסה הערבית בלשונית «العربية» למעלה, או להיעזר במדריך שלמטה.</div>
+</section>
+<section id="guide-he">
+  <h2><span class="n">2</span>מדריך למשתמש צעד אחר צעד</h2>
+  <div class="guide">
+    <a href="files/user-guide-he.pdf" target="_blank" rel="noopener"><img src="img/guide-cover-he.jpg" alt="שער המדריך"></a>
+    <div>
+      <p class="lead" style="margin-bottom:6px">קובץ PDF בן 10 עמודים, עם צילום מסך מהפלטפורמה לכל צעד:</p>
+      <ul>
+        <li>מה צריך לפני שמתחילים.</li>
+        <li>שלב 1: מקובץ האקסל לדוח המסכם (7 צעדים).</li>
+        <li>שלב 2: מהדוח לתוכנית ההתערבות (6 צעדים).</li>
+        <li>טיפים ושאלות נפוצות.</li>
+      </ul>
+      <a class="dl o" href="files/user-guide-he.pdf" target="_blank" rel="noopener">📘 פתיחת המדריך (PDF)</a>
+    </div>
+  </div>
+</section>
+<section id="templates-he">
+  <h2><span class="n">3</span>תבניות מוצעות לבניית תוכנית ההתערבות (שבלונות)</h2>
+  <div class="why">
+    <b>למה להעלות שבלונה בשלב 2?</b>
+    <ul>
+      <li>התוכנית נבנית בדיוק לפי מבנה התבנית: אותם חלקים, טבלאות וסדר.</li>
+      <li>התוכנית מגיעה מוכנה בפורמט של בית הספר, במקום מבנה כללי שצריך לסדר מחדש.</li>
+      <li>הפלטפורמה מזהה את שפת התבנית אוטומטית, ואם היא שונה משפת התוכנית מתווסף תרגום לכותרות.</li>
+    </ul>
+  </div>
+  <div class="grid">
+    <div class="card"><div class="ic">🇬🇧</div><span class="tag">אנגלית</span>
+      <h3>SMART Intervention Work Plan</h3>
+      <p>תבנית לתוכנית התערבות באנגלית בחטיבת הביניים (ז–ט), לפי חלקי המיפוי: Vocabulary, Spoken Reception, Written Reception 1–3, Written Production 1–2.</p>
+      <a class="dl" href="files/template-english-SMART-intervention-plan.docx" download>⬇ הורדה (Word)</a></div>
+    <div class="card"><div class="ic">📚</div><span class="tag">שאר המקצועות</span>
+      <h3>הצעה לבניית תוכנית התערבות</h3>
+      <p>תבנית כללית לכל מקצוע: פרטי הכיתה, התפלגות לפי רמות, מיומנויות מתחת למצופה, תוכנית לכל מיומנות, תוכנית העשרה למצטיינים, וסיכום והערכה בסוף התקופה.</p>
+      <a class="dl" href="files/template-general-intervention-plan-he.docx" download>⬇ הורדה (Word)</a></div>
+  </div>
+  <div class="tip">💡 לבית הספר יש תבנית משלו? העלו אותה במקום התבניות האלה, והתוכנית תיבנה לפיה.</div>
+</section>
+<section id="demo-he">
+  <h2><span class="n">4</span>קבצי דוגמה: מנסים את התהליך מקצה לקצה</h2>
+  <p class="lead">דוגמה מלאה לשכבה ז (ז1, ז2, ז3) באנגלית: קובץ תוצאות להתנסות, ומה ש-Claude מחזיר בכל שלב.</p>
+  <div class="flow"><span>① קובץ התוצאות</span><i>←</i><span>② ניתוח מלא</span><i>←</i><span>③ דוח מסכם</span><i>←</i><span>④ תוכנית התערבות</span></div>
+  <div class="grid">
+    <div class="card"><div class="ic">📊</div><span class="tag">להתנסות בפלטפורמה</span>
+      <h3>① קובץ תוצאות המבדק</h3>
+      <p>שלוש כיתות, 79 תלמידים, 37 שאלות במבנה מיפוי האנגלית. העלו אותו בשלב 1 ונסו את הפלטפורמה בעצמכם.</p>
+      <a class="dl o" href="files/demo-1-results-english-grade7.xlsx" download>⬇ Excel</a></div>
+    <div class="card"><div class="ic">🧮</div><span class="tag">תוצר שלב 1</span>
+      <h3>② ניתוח מלא</h3>
+      <p>גיליון לכל כיתה, ניתוח מיומנויות, רשימות תלמידים לתמיכה לפי מיומנות, והשוואה בין הכיתות עם תרשימים.</p>
+      <a class="dl" href="files/demo-2-full-analysis.xlsx" download>⬇ Excel</a></div>
+    <div class="card"><div class="ic">📄</div><span class="tag">תוצר שלב 1</span>
+      <h3>③ דוח מסכם</h3>
+      <p>דוח קצר: הממצאים העיקריים, ושני עמודים לכל כיתה עם תרשימים ותיבות «תובנות והמלצות».</p>
+      <a class="dl" href="files/demo-3-summary-report.docx" download>⬇ Word</a></div>
+    <div class="card"><div class="ic">🧭</div><span class="tag">תוצר שלב 2</span>
+      <h3>④ תוכנית התערבות</h3>
+      <p>חלק משותף (יעדים, קבוצות, חלוקת שעות, לוח זמנים) ואחריו תבנית SMART ממולאת לכל כיתה.</p>
+      <a class="dl" href="files/demo-4-intervention-plan.docx" download>⬇ Word</a></div>
+  </div>
+  <p class="note">⚠️ כל הנתונים בקבצי הדוגמה בדויים ונועדו להתנסות בלבד. השמות «תלמיד/ה 1, 2…» אינם תלמידים אמיתיים.</p>
+  <div class="tip">מה ש-Claude מכין הוא טיוטת עבודה לצוות: בדקו אותה, דונו בה, וההחלטה הפדגוגית נשארת בידיכם.</div>
+</section>
+</main>
+<footer>
+  <div class="sig">ברקים חכמים עם מונא מוסטפא</div>
+  <div>רכזת הערכה ומדריכת הערכה</div>
+</footer>
+</div>
+
+<script>
+(function(){
+  var p=new URLSearchParams(location.search).get('lang');
+  var l=(p==='he'||p==='ar')?p:(location.hash.indexOf('-he')>0?'he':'ar');
+  function set(x){document.querySelectorAll('.L').forEach(function(e){e.classList.toggle('on',e.dataset.l===x)});
+    document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.set===x)});
+    document.documentElement.lang=x;
+    document.title=x==='he'?'מדריך לפלטפורמה «מהמבדק הכיתתי לתוכנית ההתערבות» – ברקים חכמים':'دليل منصة «من المسح الصفي إلى خطة التدخل» – ومضات ذكية';
+    document.querySelectorAll('video').forEach(function(v){if(!v.closest('.L.on'))v.pause()});}
+  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){set(b.dataset.set);history.replaceState(null,'','?lang='+b.dataset.set)}});
+  set(l);
+})();
+</script>
 </body>
 </html>
