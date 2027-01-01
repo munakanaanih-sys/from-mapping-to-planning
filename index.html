@@ -363,7 +363,8 @@ function bandGaps(bands){
   }
   return g;
 }
-function bandRangeLabel(bands,i){return `${Number(bands[i].min)} – ${bandUpper(bands,i)}`;}
+/* Hebrew reads number ranges left to right: LRM marks around the dash keep "0 – 54" from showing as "54 – 0" */
+function bandRangeLabel(bands,i,lang){const d=lang==='he'?'\u200E – \u200E':' – ';return `${Number(bands[i].min)}${d}${bandUpper(bands,i)}`;}
 function buildDist(scores,bands){
   const counts=bands.map(()=>0);
   scores.forEach(s=>{counts[bandIndex(s,bands)]++;});
@@ -1613,7 +1614,7 @@ function renderPlan(){
     <button class="link" id="p-tpl-x">${t.noTpl}</button></div>
     ${P.templateLang&&P.templateLang!==PL?`<p class="note">ℹ️ ${fmt(t.tplMix,{'%T':t['lang_'+P.templateLang],'%P':t['lang_'+PL]})}</p>`:''}`:''}
   <p class="muted">${t.fNote}</p>
-  <p class="muted">📏 ${st.reportBands?fmt(t.bandsSaved,{'%B':st.reportBands.bands.map((b,i)=>`${esc(b.name)} (${bandRangeLabel(st.reportBands.bands,i)})`).join(' · ')})+` <span dir="ltr">(${st.reportBands.at})</span> <button class="link" id="bandsForget">${t.bandsForget}</button>`:t.bandsFromReport}</p>`;
+  <p class="muted">📏 ${st.reportBands?fmt(t.bandsSaved,{'%B':st.reportBands.bands.map((b,i)=>`${esc(b.name)} (${bandRangeLabel(st.reportBands.bands,i,st.lang)})`).join(' · ')})+` <span dir="ltr">(${st.reportBands.at})</span> <button class="link" id="bandsForget">${t.bandsForget}</button>`:t.bandsFromReport}</p>`;
 }
 function progWarn(p){
   const t=T(), L=planList();
